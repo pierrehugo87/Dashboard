@@ -1,0 +1,10 @@
+# Outils de VS Code et extensions
+.vscode/
+.vscode-share/
+.copilot/
+
+# Historique Python
+.python_history
+
+# Configuration locale de Streamlit (et surtout tes futurs mots de passe/clés d'API)
+.streamlit/secrets.toml
